@@ -1,0 +1,34 @@
+### Create User 
+POST http://localhost:5000/user-api/users 
+Content-Type: application/json
+
+{
+    "name": "Sufiyan",
+    "email": "sufiyan@example.com",
+    "dateOfBirth": "1990-01-01",
+    "mobileNumber": "1234567890"
+}
+
+### get user by id
+GET http://localhost:5000/user-api/users/69a6826bd7dfe017c697ecce
+
+### read all users
+GET http://localhost:5000/user-api/users
+
+
+### delete a user by id
+DELETE http://localhost:5000/user-api/users/69a6826bd7dfe017c697ecce
+
+### update user by id
+PUT http://localhost:5000/user-api/users/69a6826bd7dfe017c697ecce
+Content-Type: application/json
+
+{
+    "name": "Sufiyan Updated",
+    "email": "sufiyan.updated@example.com",     
+    "dateOfBirth": "1990-01-01",
+    "mobileNumber": "0987654321"
+}
+
+### activate user by id
+PATCH http://localhost:5000/user-api/users/69a6826bd7dfe017c697ecce
